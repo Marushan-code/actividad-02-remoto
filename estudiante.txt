@@ -2,3 +2,4 @@
 Carrera: (tu carrera)
 Semestre: (tu semestre)
 Materia: Actualización Tecnológica
+Correo: darwin.cacharani@sistemas.edu.bo
